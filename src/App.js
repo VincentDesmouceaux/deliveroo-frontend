@@ -24,7 +24,7 @@ function App() {
     const fetchData = async () => {
       try {
         const response = await axios.get(
-          "https://site--deliveroo-backend--c7br8w6v87r6.code.run/"
+          "https://deliveroo-backend-umf6.onrender.com/"
         );
         setData(response.data);
         setIsLoading(false);
